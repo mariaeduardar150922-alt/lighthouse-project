@@ -1,12 +1,12 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nexa Tech</title>
+    <meta name="description" content="Nexa Tech - Desenvolvemos soluções digitais, consultoria e tecnologia que transforma negócios para empresas que desejam inovar e crescer.">
+    <title>Nexa Tech | Soluções em Tecnologia</title>
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/script.js"></script>
+    <script src="js/script.js" defer></script>
 </head>
 <body>
 
@@ -14,12 +14,12 @@
         <div class="container header-content">
             <div class="logo">NEXA<span>TECH</span></div>
 
-            <nav>
+            <nav aria-label="Navegação principal">
                 <ul>
-                    <li class="nav-item active" onclick="showPage('home')">
+                    <li class="nav-item active" tabindex="0" role="button" onclick="showPage('home')" onkeydown="if(event.key==='Enter') showPage('home')">
                         Home
                     </li>
-                    <li class="nav-item" onclick="showPage('sobre')">
+                    <li class="nav-item" tabindex="0" role="button" onclick="showPage('sobre')" onkeydown="if(event.key==='Enter') showPage('sobre')">
                         Sobre
                     </li>
                 </ul>
@@ -32,7 +32,7 @@
         <section id="home" class="page">
 
             <div class="hero">
-                <img src="img/banner.png" class="hero-image">
+                <img src="img/banner.jpg" alt="Ambiente corporativo tecnológico da Nexa Tech" class="hero-image" fetchpriority="high">
 
                 <div class="hero-content">
                     <h1>Tecnologia que transforma negócios</h1>
@@ -42,7 +42,7 @@
                         que desejam inovar e crescer.
                     </p>
 
-                    <button onclick="showPage('sobre')">
+                    <button type="button" onclick="showPage('sobre')">
                         Conheça a Nexa Tech
                     </button>
                 </div>
@@ -59,7 +59,7 @@
                 <div class="cards">
 
                     <article class="card">
-                        <img src="img/desenvolvimento.png">
+                        <img src="img/desenvolvimento.jpg" alt="Tela com código de programação representando desenvolvimento de sistemas" loading="lazy">
 
                         <div class="card-content">
                             <h3>Desenvolvimento de Sistemas</h3>
@@ -71,7 +71,7 @@
                     </article>
 
                     <article class="card">
-                        <img src="img/consultoria.png">
+                        <img src="img/consultoria.jpg" alt="Profissionais analisando dados em consultoria tecnológica" loading="lazy">
 
                         <div class="card-content">
                             <h3>Consultoria Tecnológica</h3>
@@ -83,7 +83,7 @@
                     </article>
 
                     <article class="card">
-                        <img src="img/inovacao.png">
+                        <img src="img/inovacao.jpg" alt="Conceito visual de inovação digital e conexões tecnológicas" loading="lazy">
 
                         <div class="card-content">
                             <h3>Inovação Digital</h3>
@@ -102,7 +102,7 @@
         <section id="sobre" class="page hidden">
 
             <div class="page-banner">
-                <h1>Sobre a Nexa Tech</h1>
+                <h2>Sobre a Nexa Tech</h2>
                 <p>Conheça nossa história e nossos valores.</p>
             </div>
 
@@ -110,7 +110,7 @@
 
                 <div class="about-content">
 
-                    <img src="img/equipe.png">
+                    <img src="img/equipe.jpg" alt="Equipe da Nexa Tech colaborando em um projeto" loading="lazy">
 
                     <div class="about-text">
                         <h2>Quem somos</h2>
